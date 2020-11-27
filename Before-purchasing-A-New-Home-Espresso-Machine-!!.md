@@ -1,0 +1,6 @@
+![](https://1.bp.blogspot.com/-8Dv-Pm1jfi4/X7mVKy86-gI/AAAAAAAABFE/cT0HlEJ-px0QYkw5g6ITfmlrytoACMz_wCLcBGAsYHQ/w576-h324/Espresso.png) 
+ Instead of running to your local coffee shop or favorite corner café for the perfect cut of espresso, consider making your own at home. If the thought of becoming a kitchen barista has you shaking without any caffeine, think again! There are a wide variety of espresso machines that are geared for home use, from the basic to the same machines used by the professionals. However, before you drop a couple hundred of dollars on that top of the line espresso machine, consider your options and needs. Also, if you are experiencing sticker shock from some of the higher end espresso machines, keep in mind that you are saving a great deal on a daily basis by avoiding high priced indulgences at coffee shops or cafes.
+
+
+
+The first think you should know before choosing a home espresso machine is that there are several different varieties of machines. Each different type of machine will come with a different price tag and different capabilities. Although the top of the line machine may be nice, it may not necessarily meet your needs. Instead of buying an espresso machine simply because it is deemed the best, buy a machine that you can (and will) use on a regular basis.
