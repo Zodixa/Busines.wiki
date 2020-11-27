@@ -4,3 +4,5 @@
 
 
 The first think you should know before choosing a home espresso machine is that there are several different varieties of machines. Each different type of machine will come with a different price tag and different capabilities. Although the top of the line machine may be nice, it may not necessarily meet your needs. Instead of buying an espresso machine simply because it is deemed the best, buy a machine that you can (and will) use on a regular basis.
+
+Read on [zodixa.com](https://www.zodixa.com/2020/11/before-purchasing-new-home-espresso.html)
